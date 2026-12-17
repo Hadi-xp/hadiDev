@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Hadi Bahadori — Back-End Developer specializing in Node.js, NestJS, Express, Golang (Gin) and WordPress." />
+  <title>Hadi Bahadori | Back-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">&lt;<span>hadi</span>/&gt;</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <p class="hero-greeting"><span class="mono">$</span> Hello, I'm</p>
+        <h1 class="hero-name">Hadi Bahadori</h1>
+        <h2 class="hero-role">Back-End Developer</h2>
+        <p class="hero-text">
+          I build reliable, scalable server-side applications and APIs with
+          <strong>Node.js</strong>, <strong>Golang</strong> and <strong>WordPress</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#skills" class="btn btn-primary">View My Skills</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-card-bar">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="code-title">developer.js</span>
+          </div>
+          <pre><code><span class="c-purple">const</span> <span class="c-blue">developer</span> = {
+  <span class="c-green">name</span>: <span class="c-orange">'Hadi Bahadori'</span>,
+  <span class="c-green">age</span>: <span class="c-orange">24</span>,
+  <span class="c-green">nationality</span>: <span class="c-orange">'Persian'</span>,
+  <span class="c-green">role</span>: <span class="c-orange">'Back-End Developer'</span>,
+  <span class="c-green">stack</span>: [
+    <span class="c-orange">'Node.js'</span>, <span class="c-orange">'Express'</span>,
+    <span class="c-orange">'NestJS'</span>, <span class="c-orange">'Golang / Gin'</span>,
+    <span class="c-orange">'WordPress'</span>
+  ]
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section-head reveal">
+        <span class="section-tag mono">01. about</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Hadi Bahadori</strong>, a 24-year-old Persian back-end developer
+            passionate about building clean, performant and maintainable server-side systems.
+          </p>
+          <p>
+            I work across the JavaScript and Go ecosystems — from REST APIs with
+            <strong>Express</strong> and enterprise-grade architecture with <strong>NestJS</strong>,
+            to fast and lightweight services built with <strong>Golang &amp; Gin</strong>.
+            I also build and customize <strong>WordPress</strong> sites and back-ends.
+          </p>
+        </div>
+        <div class="about-card reveal">
+          <div class="info-row"><span>Name</span><strong>Hadi Bahadori</strong></div>
+          <div class="info-row"><span>Age</span><strong>24</strong></div>
+          <div class="info-row"><span>Nationality</span><strong>Persian</strong></div>
+          <div class="info-row"><span>Focus</span><strong>Back-End Development</strong></div>
+          <div class="info-row"><span>Status</span><strong class="status-open">Open to work</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section-head reveal">
+        <span class="section-tag mono">02. skills</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon">{ }</div>
+          <h3>Back-End</h3>
+          <p>Building robust APIs and server-side applications with the JavaScript ecosystem.</p>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">NestJS</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">GO</div>
+          <h3>Golang</h3>
+          <p>Developing fast, concurrent and lightweight web services using the Gin framework.</p>
+          <div class="tags">
+            <span class="tag">Go</span>
+            <span class="tag">Gin</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">W</div>
+          <h3>WordPress</h3>
+          <p>Creating and customizing WordPress websites, themes, plugins and back-ends.</p>
+          <div class="tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">PHP</span>
+            <span class="tag">CMS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="contact-box reveal">
+        <span class="section-tag mono">03. contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p>Interested in working together or just want to say hi? Feel free to reach out.</p>
+        <div class="contact-actions">
+          <a href="tel:+989363241408" class="btn btn-primary">Call: 0936 324 1408</a>
+          <a href="mailto:hadi..2002@gmail.com" class="btn btn-ghost">Email Me</a>
+        </div>
+        <div class="contact-details">
+          <a href="tel:+989363241408"><span>Phone</span> 09363241408</a>
+          <a href="mailto:hadi..2002@gmail.com"><span>Email</span> hadi..2002@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Hadi Bahadori. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
